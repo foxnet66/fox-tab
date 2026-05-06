@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New Tab</title>
+    <link rel="stylesheet" href="newtab.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>Open Tabs</h1>
+        <p class="subtitle">Grouped by domain. Search by title or URL.</p>
+        <div class="toolbar">
+          <label class="search-wrap" for="search-input">
+            <span class="search-label">Search</span>
+            <input
+              id="search-input"
+              class="search-input"
+              type="search"
+              placeholder="Filter tabs by title or URL..."
+              autocomplete="off"
+            />
+          </label>
+          <div class="stats">
+            <span id="total-tabs" class="stat-chip">Total tabs: 0</span>
+            <span id="visible-groups" class="stat-chip">Visible groups: 0</span>
+          </div>
+        </div>
+      </header>
+      <section class="dashboard">
+        <section class="open-tabs-section">
+          <div class="board-head">
+            <span class="board-title">Open tabs</span>
+          </div>
+          <ul id="tabs-list" class="tabs-list" aria-live="polite"></ul>
+        </section>
+        <aside class="saved-section">
+          <div class="board-head saved-head">
+            <span class="board-title">Saved for later</span>
+          </div>
+          <label class="autosave-toggle">
+            <input id="autosave-toggle" type="checkbox" />
+            <span>Auto-save when closing tabs</span>
+          </label>
+          <ul id="saved-list" class="saved-list" aria-live="polite"></ul>
+        </aside>
+      </section>
+    </main>
+    <script src="newtab.js"></script>
+  </body>
+</html>
